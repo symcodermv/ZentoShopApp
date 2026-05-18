@@ -2,8 +2,8 @@
   "name": "ZENTO Fresh Groceries",
   "short_name": "ZENTO",
   "description": "Fresh groceries delivered in Maldives",
-  "start_url": "/zentoApp/",
-  "scope": "/zentoApp/",
+  "start_url": "/ZentoShopApp/",
+  "scope": "/ZentoShopApp/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#00e5bf",
@@ -11,45 +11,22 @@
   "lang": "en",
   "icons": [
     {
-      "src": "/zentoApp/icon-192.png",
+      "src": "/ZentoShopApp/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/zentoApp/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "/zentoApp/icon-512.png",
+      "src": "/ZentoShopApp/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/zentoApp/icon-512.png",
+      "src": "/ZentoShopApp/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
-    }
-  ],
-  "screenshots": [
-    {
-      "src": "/zentoApp/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "form_factor": "narrow"
-    }
-  ],
-  "categories": ["shopping", "food"],
-  "shortcuts": [
-    {
-      "name": "Shop Now",
-      "url": "/zentoApp/",
-      "description": "Browse fresh groceries",
-      "icons": [{ "src": "/zentoApp/icon-192.png", "sizes": "192x192" }]
     }
   ]
 }
